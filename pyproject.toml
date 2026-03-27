@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ollama-tools"
+version = "0.1.0"
+description = "Local PDF summarization and policy analysis tools powered by Ollama."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ollama>=0.4.0",
+    "PyMuPDF>=1.24.0",
+]
+
+[project.scripts]
+ollama-tools = "ollama_tools.cli:main"
+
+[tool.setuptools]
+packages = ["ollama_tools"]
